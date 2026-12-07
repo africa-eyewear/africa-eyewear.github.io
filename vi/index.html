@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#efe8dc">
 <title>AFRICA EYEWEAR Shinsegae Centum City B2, Busan | Cửa hàng kính mắt, cắt kính, hoàn thuế</title>
 <meta name="description" content="Cửa hàng kính mắt và kính râm tại tầng B2 trung tâm thương mại Shinsegae Centum City, Busan. Đo mắt miễn phí, cắt kính đơn tròng lấy sau khoảng 15 phút, hoàn thuế cho du khách nước ngoài. Ray-Ban, Oakley, Miu Miu, Moscot, 999.9, EYEVAN, EYEVAN 7285, 10 eyevan, E5 eyevan.">
 <link rel="canonical" href="https://africa-eyewear.github.io/vi/">
@@ -21,30 +22,82 @@
 <meta property="og:url" content="https://africa-eyewear.github.io/vi/">
 <meta property="og:locale" content="vi_VN">
 <style>
-:root{--ink:#1b1a18;--sub:#615d56;--line:#e6e2da;--bg:#f6f4f0;--card:#fff;--gold:#a8823f}
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+:root{--cream:#efe8dc;--paper:#f8f3eb;--ink:#3a2416;--ink2:#6b5443;--green:#1f5a46;--line:rgba(58,36,22,.16)}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans CJK SC","Noto Sans JP","Noto Sans Thai",sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:20px 16px 48px}
-nav.lang{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
-nav.lang a{font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--sub);text-decoration:none;background:var(--card)}
-nav.lang a[aria-current]{border-color:var(--ink);color:var(--ink);font-weight:600}
-header .brand{font-size:13px;letter-spacing:.24em;color:var(--gold);font-weight:700}
-h1{font-size:28px;line-height:1.25;margin:6px 0 8px}
-.lead{color:var(--sub);margin:0 0 20px}
-section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px;margin:0 0 14px}
-h2{font-size:18px;margin:0 0 10px}
-dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 16px;margin:0 0 10px}
-dt{color:var(--sub);font-size:14px}dd{margin:0}
-.ko{color:var(--sub);font-size:14px}
-ol,ul{margin:0 0 10px;padding-left:20px}li{margin:4px 0}
-h3{font-size:16px;margin:14px 0 4px}
-.faq p{margin:0 0 10px;color:#33302b}
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
-.btns a{padding:9px 14px;border-radius:10px;background:var(--ink);color:#fff;text-decoration:none;font-size:14px}
-.btns a.alt{background:#ece8e0;color:var(--ink)}
-footer{color:var(--sub);font-size:13px;margin-top:18px}
-footer a{color:var(--sub)}
-@media (max-width:520px){h1{font-size:23px}dl{grid-template-columns:1fr}dt{margin-top:6px}}
+body{margin:0;background:var(--cream);color:var(--ink);word-break:keep-all;overflow-wrap:anywhere;
+ font:17px/1.6 "Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","PingFang TC","PingFang SC","Hiragino Sans","Noto Sans KR","Noto Sans CJK SC","Noto Sans JP","Noto Sans Thai",sans-serif}
+a{color:inherit}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:10px}
+.wrap{max-width:520px;margin:0 auto;padding:12px 20px 64px}
+nav.lang{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 14px;padding:0 20px}
+nav.lang::-webkit-scrollbar{display:none}
+@media (min-width:600px){nav.lang{flex-wrap:wrap;overflow:visible;margin:0 0 14px;padding:0}}
+nav.lang a{flex:none;font-size:13px;line-height:1;padding:9px 11px;border-radius:999px;color:var(--ink2);text-decoration:none}
+nav.lang a[aria-current]{background:var(--ink);color:var(--cream);font-weight:700}
+.logo{display:flex;align-items:center;gap:10px;margin:4px 2px 0;font-weight:800;font-size:13px;letter-spacing:.16em}
+.logo svg{width:46px;height:20px;fill:none;stroke:var(--ink);stroke-width:3.2}
+.chart{margin:14px 0 0;padding:26px 0 20px;background:var(--paper);border:1px solid var(--line);border-radius:24px;text-align:center}
+.chart p{position:relative;margin:0;padding:0 40px;font-weight:800;line-height:1.12;letter-spacing:.2em;text-indent:.2em}
+.chart .v{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:11px;font-weight:600;letter-spacing:0;text-indent:0;color:var(--ink2)}
+.chart .r1{font-size:clamp(88px,27vw,116px);letter-spacing:0;text-indent:0;font-weight:900}
+.chart .r2{font-size:clamp(40px,12.6vw,56px);margin-top:4px}
+.chart .r3{font-size:clamp(27px,8.4vw,37px);margin-top:8px}
+.chart .r4{font-size:clamp(14px,4.3vw,19px);letter-spacing:.12em;text-indent:.12em;margin-top:12px}
+.chart .r5{font-size:15px;font-weight:700;letter-spacing:.01em;text-indent:0;margin-top:12px;color:var(--green)}
+.cap{margin:12px 8px 0;text-align:center;font-size:15px;color:var(--ink2);text-wrap:balance}
+h1{font-size:23px;line-height:1.32;margin:30px 0 6px;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+.lead{margin:0;color:var(--ink2);font-size:16px}
+.note{margin:8px 0 0;color:var(--ink2);font-size:14px}
+.more{margin:10px 0 0;font-size:15px}.more a{color:var(--green);font-weight:700}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 0}
+.btn{display:flex;align-items:center;justify-content:center;min-height:58px;padding:0 10px;border-radius:18px;font-weight:800;font-size:17px;text-decoration:none;text-align:center;line-height:1.25}
+.btn.pri{background:var(--green);color:#fff}
+.btn.sec{border:2px solid var(--ink)}
+.btn small{display:block;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--ink2);margin-top:2px}
+.minor{text-align:center;margin:10px 0 0;font-size:14px;color:var(--ink2)}
+.minor a{color:var(--ink2);text-underline-offset:3px}
+h2{font-size:21px;line-height:1.3;margin:44px 0 8px;font-weight:800}
+ul.ch{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+ul.ch li{border-bottom:1px solid var(--line)}
+ul.ch a{display:flex;align-items:center;gap:14px;min-height:70px;padding:10px 2px;text-decoration:none}
+.ic{flex:none;width:44px;height:44px;border-radius:14px;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center}
+.ic svg{width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ch .t{min-width:0;flex:1}
+.ch b{display:block;font-size:17px;line-height:1.3}
+.ch .s{display:block;font-size:14px;line-height:1.4;color:var(--ink2)}
+.ch .h{flex:none;font-size:12px;color:var(--ink2);max-width:42%;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+dl.facts{margin:0;border-top:1px solid var(--line)}
+dl.facts div{display:grid;grid-template-columns:5.6em 1fr;gap:12px;padding:12px 2px;border-bottom:1px solid var(--line)}
+dl.facts dt{color:var(--ink2);font-size:14px;padding-top:2px}dl.facts dd{margin:0}
+dl.facts a{color:var(--green);font-weight:700}
+ol.find{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.find li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+ol.find li::before{content:counter(s);width:26px;height:26px;margin-top:1px;border-radius:50%;background:var(--ink);color:var(--cream);font-size:13px;font-weight:800;display:grid;place-items:center}
+ul.svc{list-style:none;margin:0;padding:0}
+ul.svc li{position:relative;padding:10px 0 10px 18px;border-bottom:1px solid var(--line)}
+ul.svc li::before{content:"";position:absolute;left:3px;top:21px;width:7px;height:7px;border-radius:50%;background:var(--green)}
+details{border-bottom:1px solid var(--line)}
+details summary{cursor:pointer;list-style:none;position:relative;padding:14px 34px 14px 2px;font-weight:700;line-height:1.45}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";position:absolute;right:6px;top:10px;font-size:24px;font-weight:300;color:var(--ink2)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 14px 2px;color:var(--ink2)}
+.qa{border-top:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 16px}
+.chips span{font-size:13px;line-height:1.2;padding:7px 11px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.kname{margin-top:12px;padding:14px;border-radius:18px;background:var(--paper);border:1px solid var(--line)}
+.kname p{margin:0 0 10px;font-size:15px;color:var(--ink2)}
+.kname .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.kname .kn{font-size:18px;font-weight:800;padding:8px 12px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.kname button{min-height:44px;padding:0 16px;border-radius:12px;border:0;background:var(--ink);color:var(--cream);font:inherit;font-weight:700}
+footer{margin-top:44px;font-size:13px;line-height:1.7;color:var(--ink2)}
+footer p{margin:0}footer a{color:var(--ink2)}
+@media (prefers-reduced-motion:no-preference){
+ .chart p{animation:focus .7s ease-out both}
+ .chart .r2{animation-delay:.12s}.chart .r3{animation-delay:.24s}.chart .r4{animation-delay:.36s}.chart .r5{animation-delay:.48s}
+ @keyframes focus{from{filter:blur(7px);opacity:.3}to{filter:blur(0);opacity:1}}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -56,7 +109,7 @@ footer a{color:var(--sub)}
    "url": "https://africa-eyewear.github.io/vi/",
    "name": "AFRICA EYEWEAR Shinsegae Centum City B2, Busan | Cửa hàng kính mắt, cắt kính, hoàn thuế",
    "inLanguage": "vi",
-   "dateModified": "2026-12-01",
+   "dateModified": "2026-12-07",
    "about": {
     "@id": "https://africa-eyewear.github.io/#store"
    }
@@ -313,7 +366,12 @@ footer a{color:var(--sub)}
    "sameAs": [
     "https://www.instagram.com/africa_ssg_centum/",
     "https://m.place.naver.com/place/1745538802",
-    "https://smartstore.naver.com/africa_sentum"
+    "https://smartstore.naver.com/africa_sentum",
+    "https://smartstore.naver.com/shinsegae_centumcity74",
+    "https://blog.naver.com/africa_centum",
+    "https://www.threads.com/@africa_ssg_centum",
+    "https://www.facebook.com/profile.php?id=61596605405367",
+    "https://www.rednote.com/user/profile/6b0d3b54000000000100f007"
    ]
   }
  ]
@@ -324,26 +382,29 @@ footer a{color:var(--sub)}
 <div class="wrap">
 <nav class="lang" aria-label="Language"><a href="https://africa-eyewear.github.io/" hreflang="en" lang="en">English</a><a href="https://africa-eyewear.github.io/ko/" hreflang="ko" lang="ko">한국어</a><a href="https://africa-eyewear.github.io/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="https://africa-eyewear.github.io/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="https://africa-eyewear.github.io/ja/" hreflang="ja" lang="ja">日本語</a><a href="https://africa-eyewear.github.io/vi/" hreflang="vi" lang="vi" aria-current="page">Tiếng Việt</a><a href="https://africa-eyewear.github.io/th/" hreflang="th" lang="th">ภาษาไทย</a><a href="https://africa-eyewear.github.io/id/" hreflang="id" lang="id">Bahasa Indonesia</a></nav>
 <header>
-<div class="brand">AFRICA EYEWEAR</div>
+<div class="logo"><svg viewBox="0 0 60 26" aria-hidden="true"><circle cx="13" cy="13" r="10"/><circle cx="47" cy="13" r="10"/><path d="M23 11.5c2.6-2.8 11.4-2.8 14 0"/></svg>AFRICA EYEWEAR</div>
+<div class="chart" aria-hidden="true"><p class="r1">E<span class="v">0.1</span></p><p class="r2">AFRICA<span class="v">0.2</span></p><p class="r3">EYEWEAR<span class="v">0.4</span></p><p class="r4">SHINSEGAE CENTUM B2<span class="v">0.7</span></p><p class="r5">Đo mắt miễn phí, nhanh nhất 15 phút<span class="v">1.0</span></p></div><p class="cap">Bạn đọc được dòng cuối không? Nếu mờ, hãy đến B2 đo lại.</p>
 <h1>AFRICA EYEWEAR — Shinsegae Centum City</h1>
 <p class="lead">Cửa hàng kính mắt và kính râm ở tầng hầm 2 (B2) của trung tâm thương mại Shinsegae Centum City, Haeundae, Busan.</p>
 
 
 </header>
-<div class="btns">
-<a href="https://maps.google.com/?cid=4550946113625449537">Google Maps</a>
-<a class="alt" href="https://map.naver.com/p/entry/place/1745538802">Naver Map</a>
-<a class="alt" href="tel:+82517452574">Gọi điện</a>
-<a class="alt" href="https://www.instagram.com/africa_ssg_centum/">Instagram</a>
-</div>
+<div class="acts"><a class="btn pri" href="https://maps.google.com/?cid=4550946113625449537">Google Maps</a><a class="btn sec" href="tel:+82517452574"><span>Gọi điện<small>051-745-2574</small></span></a></div><p class="minor"><a href="https://map.naver.com/p/entry/place/1745538802">Naver Map</a></p>
 
-<section><h2>Thông tin cửa hàng</h2><dl><dt>Địa chỉ</dt><dd>B2, Shinsegae Centum City, 35 Centum nam-daero, Haeundae-gu, Busan, Hàn Quốc<br><span class=ko>부산 해운대구 센텀남대로 35, 신세계백화점 센텀시티점 지하2층</span></dd><dt>Giờ mở cửa</dt><dd>Thứ Hai–Thứ Năm 10:30–20:00<br>Thứ Sáu–Chủ Nhật &amp; ngày lễ 10:30–20:30</dd><dt>Ngày nghỉ</dt><dd>Theo lịch nghỉ của Shinsegae Centum City — năm 2026: 19/10 (Thứ Hai), 9/11 (Thứ Hai)</dd><dt>Điện thoại</dt><dd><a href='tel:+82517452574'>+82-51-745-2574</a></dd><dt>Hoàn thuế</dt><dd>Có, cho du khách nước ngoài — hoàn thuế ngay tại quầy hoặc nhận phiếu hoàn thuế. Vui lòng mang hộ chiếu.</dd><dt>Thanh toán</dt><dd>Visa, Mastercard, UnionPay, Alipay, WeChat Pay</dd><dt>Ngôn ngữ</dt><dd>Tiếng Anh · các ngôn ngữ khác qua ứng dụng dịch</dd><dt>Đo mắt</dt><dd>Miễn phí, không cần đặt lịch</dd></dl></section>
-<section><h2>Cách đến cửa hàng</h2><ol><li>Đi tàu điện ngầm Busan tuyến 2 đến <b>ga Centum City</b>.</li><li>Ra <b>cửa số 10</b> — cửa hàng nằm ngay bên dưới, ở tầng B2 của trung tâm thương mại (khoảng 55 m).</li><li>Cửa hàng nằm đối diện <b>sảnh trung tâm B2</b>, trên lối đi nối khu bách hóa với khu mall.</li><li>Shinsegae Centum City nằm cùng tòa nhà với Spa Land.</li></ol></section>
-<section><h2>Dịch vụ</h2><ul><li>Đo mắt miễn phí bởi chuyên viên kính mắt có chứng chỉ — không cần đặt lịch</li><li>Cắt kính đơn tròng theo độ, lấy sau khoảng 15 phút</li><li>Lắp tròng kính theo độ và chỉnh gọng</li><li>Kính râm và gọng kính hàng hiệu chính hãng</li><li>Hoàn thuế cho du khách nước ngoài</li></ul></section>
-<section><h2>Thương hiệu</h2><p>Ray-Ban, Oakley, Miu Miu, Gucci, Burberry, Tom Ford, Thom Browne, Moncler, Mulberry, Escada, Police, EYEVAN, EYEVAN 7285, 10 eyevan, E5 eyevan, 999.9, Masunaga, KameManNen, GROOVER, OTO, Eminence, Moscot, Markus T, Frédéric Beausoleil, UNIQUEDESIGNMILANO, Lash, Laurence Paul, Public Beacon, Louis Quatorze, Sisley, WEWE, COLOR SHADE và các thương hiệu riêng của cửa hàng (Palette On, WONDER FRAME, KIBARASI, SPENSER, FACE THE MUSIC, M.ON, SOLID BLUE, AFRICA EYEWEAR).</p></section>
-<section class="faq"><h2>Câu hỏi thường gặp</h2><h3>Cắt kính ở Busan có lấy trong ngày được không?</h3><p>Được. Kính đơn tròng thường lấy được sau khoảng 15 phút. Một số loại tròng đặc biệt có thể lâu hơn — vui lòng hỏi nhân viên.</p><h3>Đo mắt có cần đặt lịch không?</h3><p>Không. Đo mắt miễn phí, bạn có thể đến thẳng cửa hàng. Chuyên viên kính mắt có chứng chỉ sẽ đo trước khi làm kính.</p><h3>Mua kính ở đây có được hoàn thuế không?</h3><p>Có. Du khách nước ngoài có thể được hoàn thuế ngay tại quầy, hoặc nhận phiếu hoàn thuế để làm thủ tục tại máy hoàn thuế của trung tâm thương mại hoặc ở sân bay. Vui lòng mang hộ chiếu.</p><h3>Cửa hàng nhận những hình thức thanh toán nào?</h3><p>Thẻ Visa và Mastercard quốc tế, UnionPay, Alipay và WeChat Pay. Giá tính bằng won Hàn Quốc (KRW).</p><h3>Nhân viên có nói tiếng Anh không?</h3><p>Có, nhân viên có thể hỗ trợ bằng tiếng Anh. Với các ngôn ngữ khác (kể cả tiếng Việt), chúng tôi dùng ứng dụng dịch.</p><h3>Cắt kính ở đây bao nhiêu tiền?</h3><p>Tùy gọng và tròng kính bạn chọn. Vui lòng hỏi tại cửa hàng — chúng tôi sẽ tư vấn theo ngân sách của bạn.</p><h3>Cửa hàng nằm chính xác ở đâu?</h3><p>Tầng B2 của Shinsegae Centum City, ngay bên dưới cửa số 10 ga Centum City (tuyến 2), đối diện sảnh trung tâm B2, trên lối đi nối khu bách hóa với khu mall.</p><h3>Cửa hàng mở cửa từ mấy giờ đến mấy giờ?</h3><p>Thứ Hai–Thứ Năm 10:30–20:00; Thứ Sáu–Chủ Nhật và ngày lễ 10:30–20:30. Nghỉ vào ngày nghỉ của trung tâm thương mại (năm 2026: 19/10 và 9/11).</p><h3>Cửa hàng có những thương hiệu nào?</h3><p>Ray-Ban, Oakley, Miu Miu, Gucci, Burberry, Tom Ford, Thom Browne, Moncler, Mulberry, Escada, Police, EYEVAN, EYEVAN 7285, 10 eyevan, E5 eyevan, 999.9, Masunaga, KameManNen, GROOVER, OTO, Eminence, Moscot, Markus T, Frédéric Beausoleil, UNIQUEDESIGNMILANO, Lash, Laurence Paul, Public Beacon, Louis Quatorze, Sisley, WEWE, COLOR SHADE và các thương hiệu riêng (Palette On, WONDER FRAME, KIBARASI, SPENSER, FACE THE MUSIC, M.ON, SOLID BLUE, AFRICA EYEWEAR).</p></section>
+<h2>Theo dõi chúng tôi</h2>
+<ul class="ch"><li><a href="https://www.instagram.com/africa_ssg_centum/" rel="me noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></span><span class="t"><b>Instagram</b><span class="s">Tiếng Hàn</span></span><span class="h">@africa_ssg_centum</span></a></li><li><a href="https://www.threads.com/@africa_ssg_centum" rel="me noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.4"/><path d="M15.4 12v1.3a2.5 2.5 0 0 0 5 0V12a8.4 8.4 0 1 0-3.3 6.7"/></svg></span><span class="t"><b>Threads</b><span class="s">繁體中文</span></span><span class="h">@africa_ssg_centum</span></a></li><li><a href="https://www.facebook.com/profile.php?id=61596605405367" rel="me noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 20.5v-7h2.6l.4-3h-3v-1.9c0-.9.3-1.5 1.5-1.5h1.6V4.4a20 20 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.1H7.6v3h2.7v7"/></svg></span><span class="t"><b>Facebook</b><span class="s">繁體中文</span></span></a></li><li><a href="https://www.rednote.com/user/profile/6b0d3b54000000000100f007" rel="me noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><text x="12" y="16.4" text-anchor="middle" font-size="11" font-weight="800" fill="currentColor" stroke="none">红</text></svg></span><span class="t"><b>Xiaohongshu (RED)</b><span class="s">简体中文</span></span></a></li><li><a href="https://blog.naver.com/africa_centum" rel="me noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="3"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg></span><span class="t"><b>Naver Blog</b><span class="s">Tiếng Hàn</span></span></a></li><li><a href="https://smartstore.naver.com/shinsegae_centumcity74" rel="me noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1.1 11.5H6.6z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg></span><span class="t"><b>Naver Smart Store</b><span class="s">Cửa hàng online</span></span></a></li></ul>
+<h2>Thông tin cửa hàng</h2>
+<dl class="facts"><div><dt>Địa chỉ</dt><dd>B2, Shinsegae Centum City, 35 Centum nam-daero, Haeundae-gu, Busan, Hàn Quốc<br><span class=ko>부산 해운대구 센텀남대로 35, 신세계백화점 센텀시티점 지하2층</span></dd></div><div><dt>Giờ mở cửa</dt><dd>Thứ Hai–Thứ Năm 10:30–20:00<br>Thứ Sáu–Chủ Nhật &amp; ngày lễ 10:30–20:30</dd></div><div><dt>Ngày nghỉ</dt><dd>Theo lịch nghỉ của Shinsegae Centum City — năm 2026: 19/10 (Thứ Hai), 9/11 (Thứ Hai)</dd></div><div><dt>Điện thoại</dt><dd><a href='tel:+82517452574'>+82-51-745-2574</a></dd></div><div><dt>Hoàn thuế</dt><dd>Có, cho du khách nước ngoài — hoàn thuế ngay tại quầy hoặc nhận phiếu hoàn thuế. Vui lòng mang hộ chiếu.</dd></div><div><dt>Thanh toán</dt><dd>Visa, Mastercard, UnionPay, Alipay, WeChat Pay</dd></div><div><dt>Ngôn ngữ</dt><dd>Tiếng Anh · các ngôn ngữ khác qua ứng dụng dịch</dd></div><div><dt>Đo mắt</dt><dd>Miễn phí, không cần đặt lịch</dd></div></dl>
+<h2>Cách đến cửa hàng</h2>
+<ol class="find"><li><span>Đi tàu điện ngầm Busan tuyến 2 đến <b>ga Centum City</b>.</span></li><li><span>Ra <b>cửa số 10</b> — cửa hàng nằm ngay bên dưới, ở tầng B2 của trung tâm thương mại (khoảng 55 m).</span></li><li><span>Cửa hàng nằm đối diện <b>sảnh trung tâm B2</b>, trên lối đi nối khu bách hóa với khu mall.</span></li><li><span>Shinsegae Centum City nằm cùng tòa nhà với Spa Land.</span></li></ol>
+<h2>Dịch vụ</h2>
+<ul class="svc"><li>Đo mắt miễn phí bởi chuyên viên kính mắt có chứng chỉ — không cần đặt lịch</li><li>Cắt kính đơn tròng theo độ, lấy sau khoảng 15 phút</li><li>Lắp tròng kính theo độ và chỉnh gọng</li><li>Kính râm và gọng kính hàng hiệu chính hãng</li><li>Hoàn thuế cho du khách nước ngoài</li></ul>
+<h2>Thương hiệu</h2>
+<details class="qa"><summary>Xem cả 32 thương hiệu</summary><div class="chips"><span>Ray-Ban</span><span>Oakley</span><span>Miu Miu</span><span>Gucci</span><span>Burberry</span><span>Tom Ford</span><span>Thom Browne</span><span>Moncler</span><span>Mulberry</span><span>Escada</span><span>Police</span><span>EYEVAN</span><span>EYEVAN 7285</span><span>10 eyevan</span><span>E5 eyevan</span><span>999.9</span><span>Masunaga</span><span>KameManNen</span><span>GROOVER</span><span>OTO</span><span>Eminence</span><span>Moscot</span><span>Markus T</span><span>Frédéric Beausoleil</span><span>UNIQUEDESIGNMILANO</span><span>Lash</span><span>Laurence Paul</span><span>Public Beacon</span><span>Louis Quatorze</span><span>Sisley</span><span>WEWE</span><span>COLOR SHADE</span></div></details>
+<h2>Câu hỏi thường gặp</h2>
+<div class="qa"><details><summary>Cắt kính ở Busan có lấy trong ngày được không?</summary><p>Được. Kính đơn tròng thường lấy được sau khoảng 15 phút. Một số loại tròng đặc biệt có thể lâu hơn — vui lòng hỏi nhân viên.</p></details><details><summary>Đo mắt có cần đặt lịch không?</summary><p>Không. Đo mắt miễn phí, bạn có thể đến thẳng cửa hàng. Chuyên viên kính mắt có chứng chỉ sẽ đo trước khi làm kính.</p></details><details><summary>Mua kính ở đây có được hoàn thuế không?</summary><p>Có. Du khách nước ngoài có thể được hoàn thuế ngay tại quầy, hoặc nhận phiếu hoàn thuế để làm thủ tục tại máy hoàn thuế của trung tâm thương mại hoặc ở sân bay. Vui lòng mang hộ chiếu.</p></details><details><summary>Cửa hàng nhận những hình thức thanh toán nào?</summary><p>Thẻ Visa và Mastercard quốc tế, UnionPay, Alipay và WeChat Pay. Giá tính bằng won Hàn Quốc (KRW).</p></details><details><summary>Nhân viên có nói tiếng Anh không?</summary><p>Có, nhân viên có thể hỗ trợ bằng tiếng Anh. Với các ngôn ngữ khác (kể cả tiếng Việt), chúng tôi dùng ứng dụng dịch.</p></details><details><summary>Cắt kính ở đây bao nhiêu tiền?</summary><p>Tùy gọng và tròng kính bạn chọn. Vui lòng hỏi tại cửa hàng — chúng tôi sẽ tư vấn theo ngân sách của bạn.</p></details><details><summary>Cửa hàng nằm chính xác ở đâu?</summary><p>Tầng B2 của Shinsegae Centum City, ngay bên dưới cửa số 10 ga Centum City (tuyến 2), đối diện sảnh trung tâm B2, trên lối đi nối khu bách hóa với khu mall.</p></details><details><summary>Cửa hàng mở cửa từ mấy giờ đến mấy giờ?</summary><p>Thứ Hai–Thứ Năm 10:30–20:00; Thứ Sáu–Chủ Nhật và ngày lễ 10:30–20:30. Nghỉ vào ngày nghỉ của trung tâm thương mại (năm 2026: 19/10 và 9/11).</p></details><details><summary>Cửa hàng có những thương hiệu nào?</summary><p>Ray-Ban, Oakley, Miu Miu, Gucci, Burberry, Tom Ford, Thom Browne, Moncler, Mulberry, Escada, Police, EYEVAN, EYEVAN 7285, 10 eyevan, E5 eyevan, 999.9, Masunaga, KameManNen, GROOVER, OTO, Eminence, Moscot, Markus T, Frédéric Beausoleil, UNIQUEDESIGNMILANO, Lash, Laurence Paul, Public Beacon, Louis Quatorze, Sisley, WEWE, COLOR SHADE và các thương hiệu riêng (Palette On, WONDER FRAME, KIBARASI, SPENSER, FACE THE MUSIC, M.ON, SOLID BLUE, AFRICA EYEWEAR).</p></details></div>
 <footer>
-<p>Cập nhật lần cuối: 2026-12-01 · <a href="https://www.africaeye.co.kr/">Thuộc AFRICA EYEWEAR, Hàn Quốc</a></p>
+<p>Cập nhật lần cuối: 2026-12-07 · <a href="https://www.africaeye.co.kr/">Thuộc AFRICA EYEWEAR, Hàn Quốc</a></p>
 <p>AFRICA EYEWEAR · Shinsegae Centum City B2, Busan · +82-51-745-2574</p>
 </footer>
 </div>

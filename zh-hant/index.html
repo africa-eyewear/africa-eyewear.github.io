@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#efe8dc">
 <title>AFRICA EYEWEAR 釜山新世界百貨 Centum City 店 B2｜配眼鏡約15分鐘、免費驗光、可退稅</title>
 <meta name="description" content="釜山新世界百貨 Centum City 店地下2樓的眼鏡、太陽眼鏡店。免費驗光，單光度數眼鏡（近視、遠視等）約15分鐘可取，外國旅客可退稅。Ray-Ban 雷朋、Oakley、Miu Miu、Moscot、999.9、MASUNAGA 增永眼鏡、EYEVAN、EYEVAN 7285、10 eyevan、E5 eyevan。">
 <link rel="canonical" href="https://africa-eyewear.github.io/zh-hant/">
@@ -21,30 +22,82 @@
 <meta property="og:url" content="https://africa-eyewear.github.io/zh-hant/">
 <meta property="og:locale" content="zh_TW">
 <style>
-:root{--ink:#1b1a18;--sub:#615d56;--line:#e6e2da;--bg:#f6f4f0;--card:#fff;--gold:#a8823f}
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+:root{--cream:#efe8dc;--paper:#f8f3eb;--ink:#3a2416;--ink2:#6b5443;--green:#1f5a46;--line:rgba(58,36,22,.16)}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans CJK SC","Noto Sans JP","Noto Sans Thai",sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:20px 16px 48px}
-nav.lang{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
-nav.lang a{font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--sub);text-decoration:none;background:var(--card)}
-nav.lang a[aria-current]{border-color:var(--ink);color:var(--ink);font-weight:600}
-header .brand{font-size:13px;letter-spacing:.24em;color:var(--gold);font-weight:700}
-h1{font-size:28px;line-height:1.25;margin:6px 0 8px}
-.lead{color:var(--sub);margin:0 0 20px}
-section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px;margin:0 0 14px}
-h2{font-size:18px;margin:0 0 10px}
-dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 16px;margin:0 0 10px}
-dt{color:var(--sub);font-size:14px}dd{margin:0}
-.ko{color:var(--sub);font-size:14px}
-ol,ul{margin:0 0 10px;padding-left:20px}li{margin:4px 0}
-h3{font-size:16px;margin:14px 0 4px}
-.faq p{margin:0 0 10px;color:#33302b}
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
-.btns a{padding:9px 14px;border-radius:10px;background:var(--ink);color:#fff;text-decoration:none;font-size:14px}
-.btns a.alt{background:#ece8e0;color:var(--ink)}
-footer{color:var(--sub);font-size:13px;margin-top:18px}
-footer a{color:var(--sub)}
-@media (max-width:520px){h1{font-size:23px}dl{grid-template-columns:1fr}dt{margin-top:6px}}
+body{margin:0;background:var(--cream);color:var(--ink);word-break:keep-all;overflow-wrap:anywhere;
+ font:17px/1.6 "Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","PingFang TC","PingFang SC","Hiragino Sans","Noto Sans KR","Noto Sans CJK SC","Noto Sans JP","Noto Sans Thai",sans-serif}
+a{color:inherit}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:10px}
+.wrap{max-width:520px;margin:0 auto;padding:12px 20px 64px}
+nav.lang{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 14px;padding:0 20px}
+nav.lang::-webkit-scrollbar{display:none}
+@media (min-width:600px){nav.lang{flex-wrap:wrap;overflow:visible;margin:0 0 14px;padding:0}}
+nav.lang a{flex:none;font-size:13px;line-height:1;padding:9px 11px;border-radius:999px;color:var(--ink2);text-decoration:none}
+nav.lang a[aria-current]{background:var(--ink);color:var(--cream);font-weight:700}
+.logo{display:flex;align-items:center;gap:10px;margin:4px 2px 0;font-weight:800;font-size:13px;letter-spacing:.16em}
+.logo svg{width:46px;height:20px;fill:none;stroke:var(--ink);stroke-width:3.2}
+.chart{margin:14px 0 0;padding:26px 0 20px;background:var(--paper);border:1px solid var(--line);border-radius:24px;text-align:center}
+.chart p{position:relative;margin:0;padding:0 40px;font-weight:800;line-height:1.12;letter-spacing:.2em;text-indent:.2em}
+.chart .v{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:11px;font-weight:600;letter-spacing:0;text-indent:0;color:var(--ink2)}
+.chart .r1{font-size:clamp(88px,27vw,116px);letter-spacing:0;text-indent:0;font-weight:900}
+.chart .r2{font-size:clamp(40px,12.6vw,56px);margin-top:4px}
+.chart .r3{font-size:clamp(27px,8.4vw,37px);margin-top:8px}
+.chart .r4{font-size:clamp(14px,4.3vw,19px);letter-spacing:.12em;text-indent:.12em;margin-top:12px}
+.chart .r5{font-size:15px;font-weight:700;letter-spacing:.01em;text-indent:0;margin-top:12px;color:var(--green)}
+.cap{margin:12px 8px 0;text-align:center;font-size:15px;color:var(--ink2);text-wrap:balance}
+h1{font-size:23px;line-height:1.32;margin:30px 0 6px;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+.lead{margin:0;color:var(--ink2);font-size:16px}
+.note{margin:8px 0 0;color:var(--ink2);font-size:14px}
+.more{margin:10px 0 0;font-size:15px}.more a{color:var(--green);font-weight:700}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 0}
+.btn{display:flex;align-items:center;justify-content:center;min-height:58px;padding:0 10px;border-radius:18px;font-weight:800;font-size:17px;text-decoration:none;text-align:center;line-height:1.25}
+.btn.pri{background:var(--green);color:#fff}
+.btn.sec{border:2px solid var(--ink)}
+.btn small{display:block;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--ink2);margin-top:2px}
+.minor{text-align:center;margin:10px 0 0;font-size:14px;color:var(--ink2)}
+.minor a{color:var(--ink2);text-underline-offset:3px}
+h2{font-size:21px;line-height:1.3;margin:44px 0 8px;font-weight:800}
+ul.ch{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+ul.ch li{border-bottom:1px solid var(--line)}
+ul.ch a{display:flex;align-items:center;gap:14px;min-height:70px;padding:10px 2px;text-decoration:none}
+.ic{flex:none;width:44px;height:44px;border-radius:14px;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center}
+.ic svg{width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ch .t{min-width:0;flex:1}
+.ch b{display:block;font-size:17px;line-height:1.3}
+.ch .s{display:block;font-size:14px;line-height:1.4;color:var(--ink2)}
+.ch .h{flex:none;font-size:12px;color:var(--ink2);max-width:42%;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+dl.facts{margin:0;border-top:1px solid var(--line)}
+dl.facts div{display:grid;grid-template-columns:5.6em 1fr;gap:12px;padding:12px 2px;border-bottom:1px solid var(--line)}
+dl.facts dt{color:var(--ink2);font-size:14px;padding-top:2px}dl.facts dd{margin:0}
+dl.facts a{color:var(--green);font-weight:700}
+ol.find{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.find li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+ol.find li::before{content:counter(s);width:26px;height:26px;margin-top:1px;border-radius:50%;background:var(--ink);color:var(--cream);font-size:13px;font-weight:800;display:grid;place-items:center}
+ul.svc{list-style:none;margin:0;padding:0}
+ul.svc li{position:relative;padding:10px 0 10px 18px;border-bottom:1px solid var(--line)}
+ul.svc li::before{content:"";position:absolute;left:3px;top:21px;width:7px;height:7px;border-radius:50%;background:var(--green)}
+details{border-bottom:1px solid var(--line)}
+details summary{cursor:pointer;list-style:none;position:relative;padding:14px 34px 14px 2px;font-weight:700;line-height:1.45}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";position:absolute;right:6px;top:10px;font-size:24px;font-weight:300;color:var(--ink2)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 14px 2px;color:var(--ink2)}
+.qa{border-top:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 16px}
+.chips span{font-size:13px;line-height:1.2;padding:7px 11px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.kname{margin-top:12px;padding:14px;border-radius:18px;background:var(--paper);border:1px solid var(--line)}
+.kname p{margin:0 0 10px;font-size:15px;color:var(--ink2)}
+.kname .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.kname .kn{font-size:18px;font-weight:800;padding:8px 12px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.kname button{min-height:44px;padding:0 16px;border-radius:12px;border:0;background:var(--ink);color:var(--cream);font:inherit;font-weight:700}
+footer{margin-top:44px;font-size:13px;line-height:1.7;color:var(--ink2)}
+footer p{margin:0}footer a{color:var(--ink2)}
+@media (prefers-reduced-motion:no-preference){
+ .chart p{animation:focus .7s ease-out both}
+ .chart .r2{animation-delay:.12s}.chart .r3{animation-delay:.24s}.chart .r4{animation-delay:.36s}.chart .r5{animation-delay:.48s}
+ @keyframes focus{from{filter:blur(7px);opacity:.3}to{filter:blur(0);opacity:1}}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -56,7 +109,7 @@ footer a{color:var(--sub)}
    "url": "https://africa-eyewear.github.io/zh-hant/",
    "name": "AFRICA EYEWEAR 釜山新世界百貨 Centum City 店 B2｜配眼鏡約15分鐘、免費驗光、可退稅",
    "inLanguage": "zh-Hant",
-   "dateModified": "2026-12-01",
+   "dateModified": "2026-12-07",
    "about": {
     "@id": "https://africa-eyewear.github.io/#store"
    }
@@ -313,7 +366,12 @@ footer a{color:var(--sub)}
    "sameAs": [
     "https://www.instagram.com/africa_ssg_centum/",
     "https://m.place.naver.com/place/1745538802",
-    "https://smartstore.naver.com/africa_sentum"
+    "https://smartstore.naver.com/africa_sentum",
+    "https://smartstore.naver.com/shinsegae_centumcity74",
+    "https://blog.naver.com/africa_centum",
+    "https://www.threads.com/@africa_ssg_centum",
+    "https://www.facebook.com/profile.php?id=61596605405367",
+    "https://www.rednote.com/user/profile/6b0d3b54000000000100f007"
    ]
   }
  ]
@@ -324,26 +382,29 @@ footer a{color:var(--sub)}
 <div class="wrap">
 <nav class="lang" aria-label="Language"><a href="https://africa-eyewear.github.io/" hreflang="en" lang="en">English</a><a href="https://africa-eyewear.github.io/ko/" hreflang="ko" lang="ko">한국어</a><a href="https://africa-eyewear.github.io/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="https://africa-eyewear.github.io/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a><a href="https://africa-eyewear.github.io/ja/" hreflang="ja" lang="ja">日本語</a><a href="https://africa-eyewear.github.io/vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="https://africa-eyewear.github.io/th/" hreflang="th" lang="th">ภาษาไทย</a><a href="https://africa-eyewear.github.io/id/" hreflang="id" lang="id">Bahasa Indonesia</a></nav>
 <header>
-<div class="brand">AFRICA EYEWEAR</div>
+<div class="logo"><svg viewBox="0 0 60 26" aria-hidden="true"><circle cx="13" cy="13" r="10"/><circle cx="47" cy="13" r="10"/><path d="M23 11.5c2.6-2.8 11.4-2.8 14 0"/></svg>AFRICA EYEWEAR</div>
+<div class="chart" aria-hidden="true"><p class="r1">E<span class="v">0.1</span></p><p class="r2">AFRICA<span class="v">0.2</span></p><p class="r3">EYEWEAR<span class="v">0.4</span></p><p class="r4">SHINSEGAE CENTUM B2<span class="v">0.7</span></p><p class="r5">免費驗光，最快15分鐘取鏡<span class="v">1.0</span></p></div><p class="cap">最後一行看得清楚嗎？看不清楚就來B2驗光。</p>
 <h1>AFRICA EYEWEAR 新世界百貨 Centum City 店</h1>
 <p class="lead">位於釜山海雲台新世界百貨 Centum City 店地下2樓（B2）的眼鏡、太陽眼鏡專賣店。免費驗光、不需預約，單光度數眼鏡約15分鐘可取，外國旅客可退稅。</p>
-<p class="lead" style="font-size:.9em;opacity:.75">本頁僅介紹釜山新世界百貨 Centum City 店（地下2樓）。</p>
-<p class="lead"><a href="https://africa-eyewear.github.io/zh-hant/busan-glasses/" style="color:var(--gold);font-weight:600">釜山配眼鏡指南：流程、交通、退稅一次看 →</a></p>
+<p class="note">本頁僅介紹釜山新世界百貨 Centum City 店（地下2樓）。</p>
+<p class="more"><a href="https://africa-eyewear.github.io/zh-hant/busan-glasses/">釜山配眼鏡指南：流程、交通、退稅一次看</a></p>
 </header>
-<div class="btns">
-<a href="https://maps.google.com/?cid=4550946113625449537">Google 地圖</a>
-<a class="alt" href="https://map.naver.com/p/entry/place/1745538802">Naver 地圖</a>
-<a class="alt" href="tel:+82517452574">電話</a>
-<a class="alt" href="https://www.instagram.com/africa_ssg_centum/">Instagram</a>
-</div>
-<section><h2>用 Naver 地圖找路</h2><p>在韓國用 Naver 地圖（네이버 지도）時，用繁體中文常常搜不到。請複製下面的韓文店名，貼到 Naver 地圖搜尋。</p><p style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span lang="ko" id="kname" style="font-size:1.15em;font-weight:700;padding:10px 14px;border:1px solid #ccc;border-radius:10px">아프리카안경 신세계백화점 센텀시티점</span><button type="button" style="padding:10px 16px;border-radius:10px;border:0;background:#111;color:#fff;font-size:1em" onclick="navigator.clipboard.writeText(document.getElementById('kname').textContent);this.textContent='已複製'">複製韓文店名</button></p></section>
-<section><h2>店鋪資訊</h2><dl><dt>地址</dt><dd>釜山市海雲台區 Centum 南大路 35 號，新世界百貨 Centum City 店 B2<br><span class=ko>부산 해운대구 센텀남대로 35, 신세계백화점 센텀시티점 지하2층</span></dd><dt>營業時間</dt><dd>週一至週四 10:30–20:00<br>週五至週日及國定假日 10:30–20:30</dd><dt>公休日</dt><dd>與新世界 Centum City 店公休日相同：2026年10月19日（週一）、11月9日（週一）</dd><dt>電話</dt><dd><a href='tel:+82517452574'>+82-51-745-2574</a></dd><dt>退稅</dt><dd>外國旅客可退稅：可在櫃檯即時退稅，或領取退稅單。請攜帶護照。</dd><dt>付款方式</dt><dd>Visa、Mastercard、銀聯、LINE Pay、支付寶、微信支付</dd><dt>語言</dt><dd>英語 · 其他語言可用翻譯軟體溝通</dd><dt>驗光</dt><dd>免費，不需預約</dd></dl></section>
-<section><h2>交通指南</h2><ol><li>搭乘釜山地鐵2號線到 <b>Centum City 站</b>（센텀시티역）。</li><li>往 <b>10號出口</b> 方向走，店就在出口正下方的百貨 B2（約55公尺）。</li><li>店面對著百貨與商場連接通道上的 <b>B2 中央廣場</b>。</li><li>新世界 Centum City 與 Spa Land（汗蒸幕）在同一棟建築內。</li></ol></section>
-<section><h2>服務項目</h2><ul><li>有證照的眼鏡師免費驗光，不需預約</li><li>單光度數眼鏡（近視、遠視等）約15分鐘可取</li><li>配鏡片、鏡框調整</li><li>正品設計師品牌太陽眼鏡與鏡框</li><li>外國旅客退稅</li></ul></section>
-<section><h2>販售品牌</h2><p>Ray-Ban, Oakley, Miu Miu, Gucci, Burberry, Tom Ford, Thom Browne, Moncler, Mulberry, Escada, Police, EYEVAN, EYEVAN 7285, 10 eyevan, E5 eyevan, 999.9, Masunaga, KameManNen, GROOVER, OTO, Eminence, Moscot, Markus T, Frédéric Beausoleil, UNIQUEDESIGNMILANO, Lash, Laurence Paul, Public Beacon, Louis Quatorze, Sisley, WEWE, COLOR SHADE，以及自有品牌（Palette On, WONDER FRAME, KIBARASI, SPENSER, FACE THE MUSIC, M.ON, SOLID BLUE, AFRICA EYEWEAR）。</p></section>
-<section class="faq"><h2>常見問題</h2><h3>在釜山配眼鏡要多久？可以當天拿嗎？</h3><p>可以。單光度數眼鏡（近視、遠視等）一般約15分鐘就能取鏡。部分特殊鏡片需要較長時間，請洽詢店員。</p><h3>驗光需要預約嗎？</h3><p>不需要。驗光免費，可直接到店。配鏡前由有證照的眼鏡師為您驗光。</p><h3>在韓國買眼鏡可以退稅嗎？</h3><p>可以。外國旅客可在櫃檯即時退稅，也可領取退稅單，到百貨的退稅機或機場辦理。請攜帶護照。</p><h3>可以用什麼方式付款？</h3><p>可使用海外發行的 Visa、Mastercard 卡，以及銀聯、LINE Pay、支付寶與微信支付。價格以韓元（KRW）計。</p><h3>有中文服務嗎？</h3><p>店員可用英語接待，其他語言（包含中文）會用翻譯軟體為您說明。</p><h3>配一副眼鏡多少錢？</h3><p>價格依您選的鏡框與鏡片而定，歡迎到店詢問，我們會依預算為您推薦。</p><h3>店在哪裡？怎麼去？</h3><p>在新世界百貨 Centum City 店 B2，地鐵2號線 Centum City 站10號出口正下方，面對百貨與商場連接通道的 B2 中央廣場。</p><h3>營業時間是幾點到幾點？</h3><p>週一至週四 10:30–20:00；週五至週日及國定假日 10:30–20:30。百貨公休日同步公休（2026年：10月19日、11月9日）。</p><h3>有哪些品牌？</h3><p>Ray-Ban, Oakley, Miu Miu, Gucci, Burberry, Tom Ford, Thom Browne, Moncler, Mulberry, Escada, Police, EYEVAN, EYEVAN 7285, 10 eyevan, E5 eyevan, 999.9, Masunaga, KameManNen, GROOVER, OTO, Eminence, Moscot, Markus T, Frédéric Beausoleil, UNIQUEDESIGNMILANO, Lash, Laurence Paul, Public Beacon, Louis Quatorze, Sisley, WEWE, COLOR SHADE，以及自有品牌（Palette On, WONDER FRAME, KIBARASI, SPENSER, FACE THE MUSIC, M.ON, SOLID BLUE, AFRICA EYEWEAR）。</p></section>
+<div class="acts"><a class="btn pri" href="https://maps.google.com/?cid=4550946113625449537">Google 地圖</a><a class="btn sec" href="tel:+82517452574"><span>電話<small>051-745-2574</small></span></a></div><p class="minor"><a href="https://map.naver.com/p/entry/place/1745538802">Naver 地圖</a></p>
+<div class="kname"><p><b>用 Naver 地圖找路</b> 在韓國用 Naver 地圖（네이버 지도）時，用繁體中文常常搜不到。請複製下面的韓文店名，貼到 Naver 地圖搜尋。</p><div class="row"><span lang="ko" id="kname" class="kn">아프리카안경 신세계백화점 센텀시티점</span><button type="button" onclick="navigator.clipboard.writeText(document.getElementById('kname').textContent);this.textContent='已複製'">複製韓文店名</button></div></div>
+<h2>在這些平台找到我們</h2>
+<ul class="ch"><li><a href="https://www.threads.com/@africa_ssg_centum" rel="me noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.4"/><path d="M15.4 12v1.3a2.5 2.5 0 0 0 5 0V12a8.4 8.4 0 1 0-3.3 6.7"/></svg></span><span class="t"><b>Threads</b><span class="s">繁體中文</span></span><span class="h">@africa_ssg_centum</span></a></li><li><a href="https://www.facebook.com/profile.php?id=61596605405367" rel="me noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 20.5v-7h2.6l.4-3h-3v-1.9c0-.9.3-1.5 1.5-1.5h1.6V4.4a20 20 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.1H7.6v3h2.7v7"/></svg></span><span class="t"><b>Facebook</b><span class="s">繁體中文</span></span></a></li><li><a href="https://www.instagram.com/africa_ssg_centum/" rel="me noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></span><span class="t"><b>Instagram</b><span class="s">韓文</span></span><span class="h">@africa_ssg_centum</span></a></li><li><a href="https://www.rednote.com/user/profile/6b0d3b54000000000100f007" rel="me noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><text x="12" y="16.4" text-anchor="middle" font-size="11" font-weight="800" fill="currentColor" stroke="none">红</text></svg></span><span class="t"><b>小紅書</b><span class="s">简体中文</span></span></a></li><li><a href="https://blog.naver.com/africa_centum" rel="me noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="3"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg></span><span class="t"><b>Naver 部落格</b><span class="s">韓文</span></span></a></li><li><a href="https://smartstore.naver.com/shinsegae_centumcity74" rel="me noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1.1 11.5H6.6z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg></span><span class="t"><b>Naver Smart Store</b><span class="s">網路商店</span></span></a></li></ul>
+<h2>店鋪資訊</h2>
+<dl class="facts"><div><dt>地址</dt><dd>釜山市海雲台區 Centum 南大路 35 號，新世界百貨 Centum City 店 B2<br><span class=ko>부산 해운대구 센텀남대로 35, 신세계백화점 센텀시티점 지하2층</span></dd></div><div><dt>營業時間</dt><dd>週一至週四 10:30–20:00<br>週五至週日及國定假日 10:30–20:30</dd></div><div><dt>公休日</dt><dd>與新世界 Centum City 店公休日相同：2026年10月19日（週一）、11月9日（週一）</dd></div><div><dt>電話</dt><dd><a href='tel:+82517452574'>+82-51-745-2574</a></dd></div><div><dt>退稅</dt><dd>外國旅客可退稅：可在櫃檯即時退稅，或領取退稅單。請攜帶護照。</dd></div><div><dt>付款方式</dt><dd>Visa、Mastercard、銀聯、LINE Pay、支付寶、微信支付</dd></div><div><dt>語言</dt><dd>英語 · 其他語言可用翻譯軟體溝通</dd></div><div><dt>驗光</dt><dd>免費，不需預約</dd></div></dl>
+<h2>交通指南</h2>
+<ol class="find"><li><span>搭乘釜山地鐵2號線到 <b>Centum City 站</b>（센텀시티역）。</span></li><li><span>往 <b>10號出口</b> 方向走，店就在出口正下方的百貨 B2（約55公尺）。</span></li><li><span>店面對著百貨與商場連接通道上的 <b>B2 中央廣場</b>。</span></li><li><span>新世界 Centum City 與 Spa Land（汗蒸幕）在同一棟建築內。</span></li></ol>
+<h2>服務項目</h2>
+<ul class="svc"><li>有證照的眼鏡師免費驗光，不需預約</li><li>單光度數眼鏡（近視、遠視等）約15分鐘可取</li><li>配鏡片、鏡框調整</li><li>正品設計師品牌太陽眼鏡與鏡框</li><li>外國旅客退稅</li></ul>
+<h2>販售品牌</h2>
+<details class="qa"><summary>查看全部 32 個品牌</summary><div class="chips"><span>Ray-Ban</span><span>Oakley</span><span>Miu Miu</span><span>Gucci</span><span>Burberry</span><span>Tom Ford</span><span>Thom Browne</span><span>Moncler</span><span>Mulberry</span><span>Escada</span><span>Police</span><span>EYEVAN</span><span>EYEVAN 7285</span><span>10 eyevan</span><span>E5 eyevan</span><span>999.9</span><span>Masunaga</span><span>KameManNen</span><span>GROOVER</span><span>OTO</span><span>Eminence</span><span>Moscot</span><span>Markus T</span><span>Frédéric Beausoleil</span><span>UNIQUEDESIGNMILANO</span><span>Lash</span><span>Laurence Paul</span><span>Public Beacon</span><span>Louis Quatorze</span><span>Sisley</span><span>WEWE</span><span>COLOR SHADE</span></div></details>
+<h2>常見問題</h2>
+<div class="qa"><details><summary>在釜山配眼鏡要多久？可以當天拿嗎？</summary><p>可以。單光度數眼鏡（近視、遠視等）一般約15分鐘就能取鏡。部分特殊鏡片需要較長時間，請洽詢店員。</p></details><details><summary>驗光需要預約嗎？</summary><p>不需要。驗光免費，可直接到店。配鏡前由有證照的眼鏡師為您驗光。</p></details><details><summary>在韓國買眼鏡可以退稅嗎？</summary><p>可以。外國旅客可在櫃檯即時退稅，也可領取退稅單，到百貨的退稅機或機場辦理。請攜帶護照。</p></details><details><summary>可以用什麼方式付款？</summary><p>可使用海外發行的 Visa、Mastercard 卡，以及銀聯、LINE Pay、支付寶與微信支付。價格以韓元（KRW）計。</p></details><details><summary>有中文服務嗎？</summary><p>店員可用英語接待，其他語言（包含中文）會用翻譯軟體為您說明。</p></details><details><summary>配一副眼鏡多少錢？</summary><p>價格依您選的鏡框與鏡片而定，歡迎到店詢問，我們會依預算為您推薦。</p></details><details><summary>店在哪裡？怎麼去？</summary><p>在新世界百貨 Centum City 店 B2，地鐵2號線 Centum City 站10號出口正下方，面對百貨與商場連接通道的 B2 中央廣場。</p></details><details><summary>營業時間是幾點到幾點？</summary><p>週一至週四 10:30–20:00；週五至週日及國定假日 10:30–20:30。百貨公休日同步公休（2026年：10月19日、11月9日）。</p></details><details><summary>有哪些品牌？</summary><p>Ray-Ban, Oakley, Miu Miu, Gucci, Burberry, Tom Ford, Thom Browne, Moncler, Mulberry, Escada, Police, EYEVAN, EYEVAN 7285, 10 eyevan, E5 eyevan, 999.9, Masunaga, KameManNen, GROOVER, OTO, Eminence, Moscot, Markus T, Frédéric Beausoleil, UNIQUEDESIGNMILANO, Lash, Laurence Paul, Public Beacon, Louis Quatorze, Sisley, WEWE, COLOR SHADE，以及自有品牌（Palette On, WONDER FRAME, KIBARASI, SPENSER, FACE THE MUSIC, M.ON, SOLID BLUE, AFRICA EYEWEAR）。</p></details></div>
 <footer>
-<p>最後更新: 2026-12-01 · <a href="https://www.africaeye.co.kr/">AFRICA EYEWEAR 韓國總部</a></p>
+<p>最後更新: 2026-12-07 · <a href="https://www.africaeye.co.kr/">AFRICA EYEWEAR 韓國總部</a></p>
 <p>AFRICA EYEWEAR · Shinsegae Centum City B2, Busan · +82-51-745-2574</p>
 </footer>
 </div>
